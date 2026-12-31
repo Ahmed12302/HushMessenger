@@ -26,7 +26,7 @@ final class SettingsText {
 
     /** The languages the settings can be picked into, each tag with its name in its own language. */
     static final String[][] LANGUAGES = {
-        {"en", "English"}, {"bg", "Български"}, {"es", "Español"}, {"it", "Italiano"}, {"pl", "Polski"}, {"ru", "Русский"},
+        {"en", "English"}, {"ar", "العربية"}, {"bg", "Български"}, {"es", "Español"}, {"it", "Italiano"}, {"pl", "Polski"}, {"ru", "Русский"},
         {"th", "ไทย"}, {"tr", "Türkçe"}, {"vi", "Tiếng Việt"}, {"zh-TW", "繁體中文"}};
 
     /** The picked language, or null to follow Messenger's. A tag no longer offered counts as no pick. */

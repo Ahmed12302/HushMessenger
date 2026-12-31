@@ -45,6 +45,8 @@ final class SettingsTranslations {
         later("ru", () -> SettingsTextRu.TEXT);
         // Polish is written the same everywhere, so one table covers pl-PL and any other region (#416).
         later("pl", () -> SettingsTextPl.TEXT);
+        // Arabic is written in Modern Standard Arabic across regions, so one table covers ar-* locales.
+        later("ar", () -> SettingsTextAr.TEXT);
     }
 
     /** Refuses a table that gives one id twice, since the later line would quietly replace the earlier one. */
